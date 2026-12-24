@@ -5,6 +5,7 @@ Module Program
 
     Sub Main()
 
+        ' If using the Professional version, put your serial key below.
         ComponentInfo.SetLicense("FREE-LIMITED-KEY")
 
         ' Create new document.

@@ -2,14 +2,14 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFrameworks>net8.0-windows;net48</TargetFrameworks>
+    <TargetFrameworks>net10.0-windows;net48</TargetFrameworks>
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="GemBox.Pdf" Version="*" />
     <Reference Include="System.IO.Compression" Condition=" '$(TargetFramework)' == 'net48' " />
-    <PackageReference Include="System.IO.Compression" Version="*" Condition=" '$(TargetFramework)' != 'net48' " />
+    <PackageReference Include="System.IO.Compression" Version="4.3.0" Condition=" '$(TargetFramework)' != 'net48' " />
   </ItemGroup>
 
   <ItemGroup>

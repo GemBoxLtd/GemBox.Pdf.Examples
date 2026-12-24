@@ -8,6 +8,7 @@ public partial class MainWindow : Window
     {
         InitializeComponent();
 
+        // If using the Professional version, put your serial key below.
         ComponentInfo.SetLicense("FREE-LIMITED-KEY");
     }
 

@@ -2,11 +2,11 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFrameworks>net8.0;net48</TargetFrameworks>
+    <TargetFrameworks>net10.0;net48</TargetFrameworks>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="GemBox.Document" Version="2025.4.107" />
+    <PackageReference Include="GemBox.Document" Version="*" />
     <PackageReference Include="GemBox.Pdf" Version="*" />
   </ItemGroup>
 

@@ -5,7 +5,7 @@
 @using GemBox.Pdf
 @using GemBox.Pdf.Content
 
-<h1>Card generator [Blazor Server App]</h1>
+<h1>File generator [Blazor Server App]</h1>
 
 <EditForm Model="model" OnSubmit="CreatePdf">
     <div class="form-group">Header text: <InputTextArea @bind-Value="model.Header" class="form-control"></InputTextArea></div>
@@ -19,6 +19,7 @@
 
     private async Task CreatePdf()
     {
+        // If using the Professional version, put your serial key below.
         ComponentInfo.SetLicense("FREE-LIMITED-KEY");
 
         // Create new document.

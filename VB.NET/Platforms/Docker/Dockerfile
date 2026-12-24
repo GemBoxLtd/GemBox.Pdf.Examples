@@ -1,7 +1,7 @@
-FROM mcr.microsoft.com/dotnet/runtime:8.0 AS base
+FROM mcr.microsoft.com/dotnet/runtime:10.0 AS base
 WORKDIR /app
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 COPY ["PdfDocker.vbproj", ""]
 RUN dotnet restore "./PdfDocker.vbproj"
@@ -13,9 +13,6 @@ FROM build AS publish
 RUN dotnet publish "PdfDocker.vbproj" -c Release -o /app/publish /p:UseAppHost=false
 
 FROM base AS final
-
-# Update package sources to include supplemental packages (contrib archive area).
-RUN sed -i 's/main/main contrib/g' /etc/apt/sources.list.d/debian.sources
 
 # Downloads the package lists from the repositories.
 RUN apt-get update

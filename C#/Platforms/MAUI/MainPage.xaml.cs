@@ -7,6 +7,7 @@ namespace PdfMaui
     {
         static MainPage()
         {
+            // If using the Professional version, put your serial key below.
             ComponentInfo.SetLicense("FREE-LIMITED-KEY");
         }
 

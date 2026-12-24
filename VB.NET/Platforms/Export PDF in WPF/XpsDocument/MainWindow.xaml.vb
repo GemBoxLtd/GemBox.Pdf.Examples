@@ -9,6 +9,7 @@ Class MainWindow
     Public Sub New()
         InitializeComponent()
 
+        ' If using the Professional version, put your serial key below.
         ComponentInfo.SetLicense("FREE-LIMITED-KEY")
     End Sub
 
