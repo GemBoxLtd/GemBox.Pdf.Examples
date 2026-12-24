@@ -31,7 +31,7 @@ Module Program
                 formattedText.AppendLine("Hello World")
 
                 ' Reset font family and size for all text appended next.
-                formattedText.FontFamily = New PdfFontFamily("Calibri")
+                formattedText.FontFamily = New PdfFontFamily("Carlito")
                 formattedText.FontSize = 12
 
                 formattedText.AppendLine(" with ")
@@ -308,17 +308,17 @@ Module Program
             Using formattedText = New PdfFormattedText()
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
 
                 formattedText.AppendLine("An example of a fully vocalised (vowelised or vowelled) Arabic ").
                     Append("from the Basmala: ")
 
                 formattedText.Language = New PdfLanguage("ar-SA")
-                formattedText.Font = New PdfFont("Arial", 24)
+                formattedText.Font = New PdfFont("Noto Naskh Arabic", 24)
                 formattedText.Append("بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.AppendLine(", which means: ").
                     Append("In the name of God, the All-Merciful, the Especially-Merciful.")
 
@@ -329,20 +329,20 @@ Module Program
                 formattedText.Append("An example of Hebrew: ")
 
                 formattedText.Language = New PdfLanguage("he-IL")
-                formattedText.Font = New PdfFont("Arial", 24)
+                formattedText.Font = New PdfFont("Noto Sans Hebrew", 24)
                 formattedText.Append("מה קורה")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.AppendLine(", which means: What's going on, ").
                     Append("and ")
 
                 formattedText.Language = New PdfLanguage("he-IL")
-                formattedText.Font = New PdfFont("Arial", 24)
+                formattedText.Font = New PdfFont("Noto Sans Hebrew", 24)
                 formattedText.Append("תודה לכולם")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.Append(", which means: Thank you all.")
 
                 page.Content.DrawText(formattedText, New PdfPoint(50, 650))
@@ -353,35 +353,35 @@ Module Program
 
                 formattedText.Append("An example of Thai: ")
                 formattedText.Language = New PdfLanguage("th-TH")
-                formattedText.Font = New PdfFont("Leelawadee UI", 16)
+                formattedText.Font = New PdfFont("Noto Sans Thai", 16)
                 formattedText.AppendLine("ภัำ")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.Append("An example of Tamil: ")
                 formattedText.Language = New PdfLanguage("ta-IN")
-                formattedText.Font = New PdfFont("Nirmala UI", 16)
+                formattedText.Font = New PdfFont("Noto Sans Tamil", 16)
                 formattedText.AppendLine("போது")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.Append("An example of Bengali: ")
                 formattedText.Language = New PdfLanguage("bn-IN")
-                formattedText.Font = New PdfFont("Nirmala UI", 16)
+                formattedText.Font = New PdfFont("Noto Sans Bengali", 16)
                 formattedText.AppendLine("আবেদনকারীর মাতার পিতার বর্তমান স্থায়ী ঠিকানা নমিনি নাম")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.Append("An example of Gujarati: ")
                 formattedText.Language = New PdfLanguage("gu-IN")
-                formattedText.Font = New PdfFont("Nirmala UI", 16)
+                formattedText.Font = New PdfFont("Noto Sans Gujarati", 16)
                 formattedText.AppendLine("કાર્બન કેમેસ્ટ્રી")
 
                 formattedText.Language = New PdfLanguage("en-US")
-                formattedText.Font = New PdfFont("Calibri", 12)
+                formattedText.Font = New PdfFont("Carlito", 12)
                 formattedText.Append("An example of Osage: ")
                 formattedText.Language = New PdfLanguage("osa")
-                formattedText.Font = New PdfFont("Gadugi", 16)
+                formattedText.Font = New PdfFont("Noto Sans Osage", 16)
                 formattedText.Append("𐓏𐓘𐓻𐓘𐓻𐓟 𐒻𐓟")
 
                 page.Content.DrawText(formattedText, New PdfPoint(50, 350))

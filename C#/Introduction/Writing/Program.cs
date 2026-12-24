@@ -33,7 +33,7 @@ class Program
                 formattedText.AppendLine("Hello World");
 
                 // Reset font family and size for all text appended next.
-                formattedText.FontFamily = new PdfFontFamily("Calibri");
+                formattedText.FontFamily = new PdfFontFamily("Carlito");
                 formattedText.FontSize = 12;
 
                 formattedText.AppendLine(" with ");
@@ -313,17 +313,17 @@ class Program
             using (var formattedText = new PdfFormattedText())
             {
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
 
                 formattedText.AppendLine("An example of a fully vocalised (vowelised or vowelled) Arabic ").
                     Append("from the Basmala: ");
 
                 formattedText.Language = new PdfLanguage("ar-SA");
-                formattedText.Font = new PdfFont("Arial", 24);
+                formattedText.Font = new PdfFont("Noto Naskh Arabic", 24);
                 formattedText.Append("بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.AppendLine(", which means: ").
                     Append("In the name of God, the All-Merciful, the Especially-Merciful.");
 
@@ -334,20 +334,20 @@ class Program
                 formattedText.Append("An example of Hebrew: ");
 
                 formattedText.Language = new PdfLanguage("he-IL");
-                formattedText.Font = new PdfFont("Arial", 24);
+                formattedText.Font = new PdfFont("Noto Sans Hebrew", 24);
                 formattedText.Append("מה קורה");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.AppendLine(", which means: What's going on, ").
                     Append("and ");
 
                 formattedText.Language = new PdfLanguage("he-IL");
-                formattedText.Font = new PdfFont("Arial", 24);
+                formattedText.Font = new PdfFont("Noto Sans Hebrew", 24);
                 formattedText.Append("תודה לכולם");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.Append(", which means: Thank you all.");
 
                 page.Content.DrawText(formattedText, new PdfPoint(50, 650));
@@ -358,35 +358,35 @@ class Program
 
                 formattedText.Append("An example of Thai: ");
                 formattedText.Language = new PdfLanguage("th-TH");
-                formattedText.Font = new PdfFont("Leelawadee UI", 16);
+                formattedText.Font = new PdfFont("Noto Sans Thai", 16);
                 formattedText.AppendLine("ภัำ");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.Append("An example of Tamil: ");
                 formattedText.Language = new PdfLanguage("ta-IN");
-                formattedText.Font = new PdfFont("Nirmala UI", 16);
+                formattedText.Font = new PdfFont("Noto Sans Tamil", 16);
                 formattedText.AppendLine("போது");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.Append("An example of Bengali: ");
                 formattedText.Language = new PdfLanguage("bn-IN");
-                formattedText.Font = new PdfFont("Nirmala UI", 16);
+                formattedText.Font = new PdfFont("Noto Sans Bengali", 16);
                 formattedText.AppendLine("আবেদনকারীর মাতার পিতার বর্তমান স্থায়ী ঠিকানা নমিনি নাম");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.Append("An example of Gujarati: ");
                 formattedText.Language = new PdfLanguage("gu-IN");
-                formattedText.Font = new PdfFont("Nirmala UI", 16);
+                formattedText.Font = new PdfFont("Noto Sans Gujarati", 16);
                 formattedText.AppendLine("કાર્બન કેમેસ્ટ્રી");
 
                 formattedText.Language = new PdfLanguage("en-US");
-                formattedText.Font = new PdfFont("Calibri", 12);
+                formattedText.Font = new PdfFont("Carlito", 12);
                 formattedText.Append("An example of Osage: ");
                 formattedText.Language = new PdfLanguage("osa");
-                formattedText.Font = new PdfFont("Gadugi", 16);
+                formattedText.Font = new PdfFont("Noto Sans Osage", 16);
                 formattedText.Append("𐓏𐓘𐓻𐓘𐓻𐓟 𐒻𐓟");
 
                 page.Content.DrawText(formattedText, new PdfPoint(50, 350));
