@@ -366,7 +366,7 @@ Module Program
                 formattedText.Language = New PdfLanguage("en-US")
                 formattedText.Font = New PdfFont("Calibri", 12)
                 formattedText.Append("An example of Bengali: ")
-                formattedText.Language = New PdfLanguage("be-IN")
+                formattedText.Language = New PdfLanguage("bn-IN")
                 formattedText.Font = New PdfFont("Nirmala UI", 16)
                 formattedText.AppendLine("আবেদনকারীর মাতার পিতার বর্তমান স্থায়ী ঠিকানা নমিনি নাম")
 

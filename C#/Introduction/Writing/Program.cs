@@ -371,7 +371,7 @@ class Program
                 formattedText.Language = new PdfLanguage("en-US");
                 formattedText.Font = new PdfFont("Calibri", 12);
                 formattedText.Append("An example of Bengali: ");
-                formattedText.Language = new PdfLanguage("be-IN");
+                formattedText.Language = new PdfLanguage("bn-IN");
                 formattedText.Font = new PdfFont("Nirmala UI", 16);
                 formattedText.AppendLine("আবেদনকারীর মাতার পিতার বর্তমান স্থায়ী ঠিকানা নমিনি নাম");
 
